@@ -5,132 +5,119 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Mr.Faisal Seller | Global Marketplace</title>
-<meta name="description" content="Buy and sell ready-made websites and online businesses worldwide.">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,sans-serif;background:#f8f6fc;color:#252039}
-header{background:#4c168d;color:white;padding:20px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px}
-.logo{font-size:23px;font-weight:bold}
-nav a{color:white;text-decoration:none;margin:8px;font-size:14px}
-.hero{text-align:center;padding:75px 20px;background:linear-gradient(135deg,#43117d,#9860df);color:white}
-.hero h1{font-size:38px;margin-bottom:15px}
-.hero p{font-size:17px;margin-bottom:25px}
-.btn{display:inline-block;background:white;color:#541b98;padding:13px 22px;border-radius:8px;text-decoration:none;font-weight:bold;border:0;cursor:pointer}
-section{padding:45px 6%}
-h2{text-align:center;color:#57209b;margin-bottom:12px}
-.sub{text-align:center;color:#777;margin-bottom:28px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
-.card{background:white;padding:25px;border-radius:13px;box-shadow:0 3px 15px #e6dff0}
-.card h3{color:#58219a;margin:12px 0}
-.icon{font-size:42px}
-.card p{color:#666;font-size:14px;line-height:1.6}
-.search{text-align:center;padding:25px}
-.search input{width:90%;max-width:520px;padding:15px;border:1px solid #ddd;border-radius:8px;font-size:16px}
-.sell{background:#eee5fa;text-align:center;padding:45px 20px;border-radius:14px}
-.sell p{margin:15px 0}
-.btn-purple{background:#58209b;color:white;padding:13px 22px;border:0;border-radius:8px;cursor:pointer;text-decoration:none;display:inline-block;font-weight:bold}
-form{max-width:520px;margin:20px auto;background:white;padding:25px;border-radius:12px;box-shadow:0 3px 15px #e6dff0}
-form input,form select,form textarea{width:100%;padding:13px;margin:8px 0;border:1px solid #ddd;border-radius:7px;font:inherit}
-footer{background:#24113c;color:white;text-align:center;padding:30px;line-height:2}
-footer a{color:white}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial;background:#100b20;color:white}
+header{background:#241044;padding:22px;text-align:center}
+header h1{color:#c9a5ff;margin:0}
+nav{text-align:center;padding:15px}
+button{background:#8b45ed;color:white;border:0;padding:12px 20px;border-radius:9px;cursor:pointer;margin:5px}
+main{max-width:650px;margin:30px auto;padding:20px}
+.card{background:#211638;padding:25px;border-radius:15px;margin:15px 0}
+input,select{width:100%;padding:13px;margin:9px 0;border-radius:8px;border:1px solid #7555a0;background:#160f25;color:white}
+h2{color:#c9a5ff}
+#status{color:#d5baff}
 </style>
 </head>
 <body>
 <header>
-<div class="logo">Mr.Faisal Seller 🌍</div>
-<nav>
-<a href="#home">Home</a>
-<a href="#websites">Websites</a>
-<a href="#business">Businesses</a>
-<a href="#sell">Sell</a>
-<a href="#contact">Contact</a>
-</nav>
+<h1>Mr.Faisal Seller</h1>
+<p>Global Website & Product Marketplace</p>
 </header>
-
-<div class="hero" id="home">
-<h1>Buy & Sell Websites Worldwide</h1>
-<p>Your Global Marketplace for Websites and Online Businesses.</p>
-<a class="btn" href="#websites">Explore Marketplace</a>
-</div>
-
-<div class="search">
-<input type="search" id="searchBox" placeholder="Search websites and businesses..." oninput="searchListings()">
-</div>
-
-<section id="websites">
-<h2>Ready-made Websites</h2>
-<p class="sub">Discover websites ready for their next owner.</p>
-<div class="grid" id="websiteGrid">
-<div class="card listing"><div class="icon">💻</div><h3>Business Websites</h3><p>Professional websites ready for a new owner.</p></div>
-<div class="card listing"><div class="icon">🛒</div><h3>E-commerce Websites</h3><p>Online store website listings.</p></div>
-<div class="card listing"><div class="icon">📰</div><h3>Blogs & Portfolios</h3><p>Explore blogs and portfolio websites.</p></div>
-</div>
+<nav>
+<button onclick="show('register')">Create Account</button>
+<button onclick="show('login')">Login</button>
+<button onclick="show('home')">Home</button>
+</nav>
+<main>
+<section id="home" class="card">
+<h2>Welcome to Mr.Faisal Seller</h2>
+<p>Buy and sell websites and products worldwide.</p>
+<p id="status">Connect your account to get started.</p>
 </section>
 
-<section id="business">
-<h2>Online Businesses</h2>
-<p class="sub">Explore online businesses listed for sale.</p>
-<div class="grid">
-<div class="card listing"><div class="icon">📈</div><h3>Online Stores</h3><p>Discover online retail business opportunities.</p></div>
-<div class="card listing"><div class="icon">🌐</div><h3>Digital Businesses</h3><p>Explore digital service businesses.</p></div>
-<div class="card listing"><div class="icon">📊</div><h3>Established Businesses</h3><p>Listings with business performance details.</p></div>
-</div>
-</section>
-
-<section id="sell">
-<div class="sell">
-<h2>Sell Your Website or Business</h2>
-<p>Reach potential buyers around the world.</p>
-<a href="#listingForm" class="btn-purple">Create a Listing</a>
-</div>
-<form id="listingForm" onsubmit="submitListing(event)">
-<h2>Submit Your Listing</h2>
-<input id="sellerName" placeholder="Your Name" required>
-<input id="sellerEmail" type="email" placeholder="Your Email" required>
-<select id="listingType" required>
-<option value="">Select Listing Type</option>
-<option>Ready-made Website</option>
-<option>Online Business</option>
+<section id="register" class="card" hidden>
+<h2>Create Account</h2>
+<input id="regname" placeholder="Full Name">
+<input id="regemail" type="email" placeholder="Email">
+<input id="regpass" type="password" placeholder="Password">
+<select id="role">
+<option value="buyer">Buyer</option>
+<option value="seller">Seller</option>
 </select>
-<input id="listingTitle" placeholder="Website or Business Name" required>
-<input id="listingPrice" type="number" min="1" placeholder="Asking Price" required>
-<textarea id="listingDetails" placeholder="Describe your website or business" required></textarea>
-<button class="btn-purple" type="submit">Submit Enquiry</button>
-<p id="formMessage"></p>
-</form>
+<button onclick="register()">Register</button>
+<p id="regmsg"></p>
 </section>
 
-<section id="contact">
-<h2>Contact Us</h2>
-<p class="sub">Interested in our global marketplace? Get in touch.</p>
+<section id="login" class="card" hidden>
+<h2>Login</h2>
+<input id="email" type="email" placeholder="Email">
+<input id="pass" type="password" placeholder="Password">
+<button onclick="login()">Login</button>
+<p id="loginmsg"></p>
 </section>
 
-<footer>
-<strong>Mr.Faisal Seller</strong>
-<p>Buy & Sell Websites Worldwide 🌍</p>
-<p>© 2026 Mr.Faisal Seller. All rights reserved.</p>
-</footer>
+<section id="dashboard" class="card" hidden>
+<h2>My Dashboard</h2>
+<p id="welcome"></p>
+<button onclick="logout()">Logout</button>
+</section>
+</main>
 
 <script>
-function searchListings(){
-let q=document.getElementById('searchBox').value.toLowerCase();
-document.querySelectorAll('.listing').forEach(card=>{
-card.style.display=card.innerText.toLowerCase().includes(q)?'block':'none';
+const SUPABASE_URL = "YAHAN_PROJECT_URL";
+const SUPABASE_KEY = "YAHAN_ANON_KEY";
+
+const client = supabase.createClient(SUPABASE_URL,SUPABASE_KEY);
+
+function show(id){
+document.querySelectorAll("main section").forEach(s=>s.hidden=true);
+document.getElementById(id).hidden=false;
+}
+
+async function register(){
+const name=document.getElementById("regname").value.trim();
+const email=document.getElementById("regemail").value.trim();
+const password=document.getElementById("regpass").value;
+const role=document.getElementById("role").value;
+const msg=document.getElementById("regmsg");
+
+if(!name||!email||!password){msg.textContent="Please fill all fields.";return;}
+if(password.length<8){msg.textContent="Password must be at least 8 characters.";return;}
+
+const {data,error}=await client.auth.signUp({
+email,password,
+options:{data:{full_name:name,role:role}}
 });
+
+msg.textContent=error?error.message:"Account created! Check your email to verify it.";
 }
-function submitListing(e){
-e.preventDefault();
-let name=document.getElementById('sellerName').value;
-let email=document.getElementById('sellerEmail').value;
-let type=document.getElementById('listingType').value;
-let title=document.getElementById('listingTitle').value;
-let price=document.getElementById('listingPrice').value;
-let details=document.getElementById('listingDetails').value;
-let subject=encodeURIComponent('New Marketplace Listing: '+title);
-let body=encodeURIComponent('Seller: '+name+'\nEmail: '+email+'\nType: '+type+'\nTitle: '+title+'\nPrice: '+price+'\nDetails: '+details);
-document.getElementById('formMessage').innerText='Your email app will open to send this enquiry.';
-window.location.href='mailto:?subject='+subject+'&body='+body;
+
+async function login(){
+const email=document.getElementById("email").value.trim();
+const password=document.getElementById("pass").value;
+const msg=document.getElementById("loginmsg");
+
+const {data,error}=await client.auth.signInWithPassword({email,password});
+if(error){msg.textContent=error.message;return;}
+document.getElementById("welcome").textContent="Welcome "+(data.user.user_metadata.full_name||data.user.email);
+show("dashboard");
 }
+
+async function logout(){
+await client.auth.signOut();
+show("home");
+}
+
+async function checkSession(){
+const {data}=await client.auth.getSession();
+if(data.session){
+document.getElementById("welcome").textContent="Welcome "+(data.session.user.user_metadata.full_name||data.session.user.email);
+show("dashboard");
+}
+}
+checkSession();
 </script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
