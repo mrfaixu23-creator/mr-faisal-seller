@@ -68,6 +68,13 @@ h2{color:#c9a5ff}
 <script>
 const SUPABASE_URL = "YAHAN_PROJECT_URL";
 const SUPABASE_KEY = "YAHAN_ANON_KEY";
+  const { data: { user } } = await supabaseClient.auth.getUser();
+
+if (user) {
+  console.log("User logged in:", user.id);
+} else {
+  console.log("User not logged in");
+}
 
 const client = supabase.createClient(SUPABASE_URL,SUPABASE_KEY);
 
@@ -118,6 +125,23 @@ show("dashboard");
 }
 }
 checkSession();
+  async function checkOwner() {
+  const { data: { user } } = await supabaseClient.auth.getUser();
+
+  if (!user) return;
+
+  const { data } = await supabaseClient
+    .from("profiles")
+    .select("role")
+    .eq("id", user.id)
+    .single();
+
+  if (data && data.role === "owner") {
+    document.getElementById("ownerPanel").style.display = "block";
+  }
+}
+
+checkOwner();
 </script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
@@ -132,5 +156,12 @@ const supabaseClient = supabase.createClient(
 
 console.log("Mr.Faisal Seller Connected!");
 </script>
+  <div id="ownerPanel" style="display:none; padding:20px;">
+  <h2>Mr.Faisal Seller - Owner Panel</h2>
+  <p>Welcome, Owner!</p>
+  <button onclick="supabaseClient.auth.signOut().then(()=>location.reload())">
+    Logout
+  </button>
+  </div>
 </body>
 </html>
