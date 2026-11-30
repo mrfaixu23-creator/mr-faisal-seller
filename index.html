@@ -5,29 +5,33 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Mr.Faisal Seller | Global Marketplace</title>
-<meta name="description" content="Discover products and connect with sellers worldwide at Mr.Faisal Seller.">
+<meta name="description" content="Buy and sell ready-made websites and online businesses worldwide.">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,sans-serif;background:#f8f7fc;color:#24213a}
-header{background:#5520a8;color:white;padding:20px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
+body{font-family:Arial,sans-serif;background:#f8f6fc;color:#252039}
+header{background:#4c168d;color:white;padding:20px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px}
 .logo{font-size:23px;font-weight:bold}
 nav a{color:white;text-decoration:none;margin:8px;font-size:14px}
-.hero{text-align:center;padding:75px 20px;background:linear-gradient(135deg,#5520a8,#9b65e9);color:white}
+.hero{text-align:center;padding:75px 20px;background:linear-gradient(135deg,#43117d,#9860df);color:white}
 .hero h1{font-size:38px;margin-bottom:15px}
 .hero p{font-size:17px;margin-bottom:25px}
-.btn{display:inline-block;background:white;color:#5520a8;padding:13px 23px;border-radius:8px;text-decoration:none;font-weight:bold}
-.search{padding:25px;text-align:center}
-.search input{width:90%;max-width:500px;padding:15px;border:1px solid #ddd;border-radius:8px;font-size:16px}
-section{padding:35px 6%}
-h2{text-align:center;color:#5520a8;margin-bottom:25px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
-.card{background:white;padding:25px;border-radius:12px;text-align:center;box-shadow:0 3px 15px #ddd}
-.card h3{margin:12px 0;color:#5520a8}
-.card p{color:#666;font-size:14px}
-.icon{font-size:38px}
-.seller{background:#eee6fb;text-align:center;padding:45px 20px;border-radius:14px}
-.seller p{margin:15px}
-footer{background:#24133e;color:white;text-align:center;padding:30px 15px;line-height:2}
+.btn{display:inline-block;background:white;color:#541b98;padding:13px 22px;border-radius:8px;text-decoration:none;font-weight:bold;border:0;cursor:pointer}
+section{padding:45px 6%}
+h2{text-align:center;color:#57209b;margin-bottom:12px}
+.sub{text-align:center;color:#777;margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:white;padding:25px;border-radius:13px;box-shadow:0 3px 15px #e6dff0}
+.card h3{color:#58219a;margin:12px 0}
+.icon{font-size:42px}
+.card p{color:#666;font-size:14px;line-height:1.6}
+.search{text-align:center;padding:25px}
+.search input{width:90%;max-width:520px;padding:15px;border:1px solid #ddd;border-radius:8px;font-size:16px}
+.sell{background:#eee5fa;text-align:center;padding:45px 20px;border-radius:14px}
+.sell p{margin:15px 0}
+.btn-purple{background:#58209b;color:white;padding:13px 22px;border:0;border-radius:8px;cursor:pointer;text-decoration:none;display:inline-block;font-weight:bold}
+form{max-width:520px;margin:20px auto;background:white;padding:25px;border-radius:12px;box-shadow:0 3px 15px #e6dff0}
+form input,form select,form textarea{width:100%;padding:13px;margin:8px 0;border:1px solid #ddd;border-radius:7px;font:inherit}
+footer{background:#24113c;color:white;text-align:center;padding:30px;line-height:2}
 footer a{color:white}
 </style>
 </head>
@@ -36,52 +40,97 @@ footer a{color:white}
 <div class="logo">Mr.Faisal Seller 🌍</div>
 <nav>
 <a href="#home">Home</a>
-<a href="#products">Products</a>
-<a href="#seller">Become a Seller</a>
+<a href="#websites">Websites</a>
+<a href="#business">Businesses</a>
+<a href="#sell">Sell</a>
 <a href="#contact">Contact</a>
 </nav>
 </header>
 
 <div class="hero" id="home">
-<h1>Welcome to Mr.Faisal Seller</h1>
-<p>Your Global Marketplace – India to the World</p>
-<a class="btn" href="#products">Explore Marketplace</a>
+<h1>Buy & Sell Websites Worldwide</h1>
+<p>Your Global Marketplace for Websites and Online Businesses.</p>
+<a class="btn" href="#websites">Explore Marketplace</a>
 </div>
 
 <div class="search">
-<input type="search" placeholder="Search products...">
+<input type="search" id="searchBox" placeholder="Search websites and businesses..." oninput="searchListings()">
 </div>
 
-<section id="products">
-<h2>Explore Categories</h2>
-<div class="cards">
-<div class="card"><div class="icon">👕</div><h3>Fashion</h3><p>Discover fashion products.</p></div>
-<div class="card"><div class="icon">📱</div><h3>Electronics</h3><p>Explore modern technology.</p></div>
-<div class="card"><div class="icon">🏠</div><h3>Home & Living</h3><p>Products for your home.</p></div>
-<div class="card"><div class="icon">🎁</div><h3>Accessories</h3><p>Discover more products.</p></div>
+<section id="websites">
+<h2>Ready-made Websites</h2>
+<p class="sub">Discover websites ready for their next owner.</p>
+<div class="grid" id="websiteGrid">
+<div class="card listing"><div class="icon">💻</div><h3>Business Websites</h3><p>Professional websites ready for a new owner.</p></div>
+<div class="card listing"><div class="icon">🛒</div><h3>E-commerce Websites</h3><p>Online store website listings.</p></div>
+<div class="card listing"><div class="icon">📰</div><h3>Blogs & Portfolios</h3><p>Explore blogs and portfolio websites.</p></div>
 </div>
 </section>
 
-<section id="seller">
-<div class="seller">
-<h2>Become a Seller</h2>
-<p>Grow your business and reach customers around the world.</p>
-<a class="btn" href="mailto:contact@mrfaixuseller.com?subject=Seller%20Registration">Contact to Join</a>
+<section id="business">
+<h2>Online Businesses</h2>
+<p class="sub">Explore online businesses listed for sale.</p>
+<div class="grid">
+<div class="card listing"><div class="icon">📈</div><h3>Online Stores</h3><p>Discover online retail business opportunities.</p></div>
+<div class="card listing"><div class="icon">🌐</div><h3>Digital Businesses</h3><p>Explore digital service businesses.</p></div>
+<div class="card listing"><div class="icon">📊</div><h3>Established Businesses</h3><p>Listings with business performance details.</p></div>
 </div>
+</section>
+
+<section id="sell">
+<div class="sell">
+<h2>Sell Your Website or Business</h2>
+<p>Reach potential buyers around the world.</p>
+<a href="#listingForm" class="btn-purple">Create a Listing</a>
+</div>
+<form id="listingForm" onsubmit="submitListing(event)">
+<h2>Submit Your Listing</h2>
+<input id="sellerName" placeholder="Your Name" required>
+<input id="sellerEmail" type="email" placeholder="Your Email" required>
+<select id="listingType" required>
+<option value="">Select Listing Type</option>
+<option>Ready-made Website</option>
+<option>Online Business</option>
+</select>
+<input id="listingTitle" placeholder="Website or Business Name" required>
+<input id="listingPrice" type="number" min="1" placeholder="Asking Price" required>
+<textarea id="listingDetails" placeholder="Describe your website or business" required></textarea>
+<button class="btn-purple" type="submit">Submit Enquiry</button>
+<p id="formMessage"></p>
+</form>
 </section>
 
 <section id="contact">
 <h2>Contact Us</h2>
-<div class="card">
-<p>Have questions about our marketplace?</p>
-<p>Email: Contact us to learn more.</p>
-</div>
+<p class="sub">Interested in our global marketplace? Get in touch.</p>
 </section>
 
 <footer>
 <strong>Mr.Faisal Seller</strong>
-<p>Building a Global Marketplace 🌍</p>
+<p>Buy & Sell Websites Worldwide 🌍</p>
 <p>© 2026 Mr.Faisal Seller. All rights reserved.</p>
 </footer>
+
+<script>
+function searchListings(){
+let q=document.getElementById('searchBox').value.toLowerCase();
+document.querySelectorAll('.listing').forEach(card=>{
+card.style.display=card.innerText.toLowerCase().includes(q)?'block':'none';
+});
+}
+function submitListing(e){
+e.preventDefault();
+let name=document.getElementById('sellerName').value;
+let email=document.getElementById('sellerEmail').value;
+let type=document.getElementById('listingType').value;
+let title=document.getElementById('listingTitle').value;
+let price=document.getElementById('listingPrice').value;
+let details=document.getElementById('listingDetails').value;
+let subject=encodeURIComponent('New Marketplace Listing: '+title);
+let body=encodeURIComponent('Seller: '+name+'\nEmail: '+email+'\nType: '+type+'\nTitle: '+title+'\nPrice: '+price+'\nDetails: '+details);
+document.getElementById('formMessage').innerText='Your email app will open to send this enquiry.';
+window.location.href='mailto:?subject='+subject+'&body='+body;
+}
+</script>
 </body>
 </html>
