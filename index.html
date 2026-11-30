@@ -125,6 +125,19 @@ show("dashboard");
 }
 }
 checkSession();
+</script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script>
+const SUPABASE_URL = "https://zteqxzmmluimmmdoezha.supabase.co";
+const SUPABASE_KEY = "sb_publishable_dB570cC4pZAIwBCibJiWww_aO4Y4N4Q";
+
+const supabaseClient = supabase.createClient(
+  SUPABASE_URL,
+  SUPABASE_KEY
+);
+
+console.log("Mr.Faisal Seller Connected!");
   async function checkOwner() {
   const { data: { user } } = await supabaseClient.auth.getUser();
 
@@ -142,19 +155,6 @@ checkSession();
 }
 
 checkOwner();
-</script>
-  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-
-<script>
-const SUPABASE_URL = "https://zteqxzmmluimmmdoezha.supabase.co";
-const SUPABASE_KEY = "sb_publishable_dB570cC4pZAIwBCibJiWww_aO4Y4N4Q";
-
-const supabaseClient = supabase.createClient(
-  SUPABASE_URL,
-  SUPABASE_KEY
-);
-
-console.log("Mr.Faisal Seller Connected!");
 </script>
   <div id="ownerPanel" style="display:none; padding:20px;">
   <h2>Mr.Faisal Seller - Owner Panel</h2>
