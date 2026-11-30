@@ -4,298 +4,84 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Mr.Faisal Seller - Discover websites, electronics, fashion and useful products.">
-<title>Mr.Faisal Seller | Online Store</title>
-
+<title>Mr.Faisal Seller | Global Marketplace</title>
+<meta name="description" content="Discover products and connect with sellers worldwide at Mr.Faisal Seller.">
 <style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  font-family: Arial, sans-serif;
-}
-
-body {
-  background: #100b1d;
-  color: white;
-}
-
-header {
-  background: #1b1030;
-  padding: 20px 7%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 15px;
-  border-bottom: 1px solid #6332a5;
-}
-
-.logo {
-  color: #c084fc;
-  font-size: 24px;
-  font-weight: bold;
-}
-
-nav a {
-  color: white;
-  text-decoration: none;
-  margin: 8px;
-  font-size: 14px;
-}
-
-nav a:hover {
-  color: #c084fc;
-}
-
-.hero {
-  text-align: center;
-  padding: 90px 20px;
-  background: linear-gradient(135deg,#35105f,#160c29,#090611);
-}
-
-.hero h1 {
-  font-size: 42px;
-  margin-bottom: 15px;
-}
-
-.hero h1 span {
-  color: #c084fc;
-}
-
-.hero p {
-  color: #ddd;
-  margin-bottom: 28px;
-  line-height: 1.7;
-}
-
-.btn {
-  display: inline-block;
-  background: #9333ea;
-  color: white;
-  padding: 13px 25px;
-  border-radius: 30px;
-  text-decoration: none;
-  margin: 5px;
-  font-weight: bold;
-}
-
-.btn:hover {
-  background: #a855f7;
-}
-
-section {
-  padding: 55px 7%;
-}
-
-.section-title {
-  text-align: center;
-  font-size: 30px;
-  color: #c084fc;
-  margin-bottom: 30px;
-}
-
-.categories, .products {
-  display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(210px,1fr));
-  gap: 20px;
-}
-
-.card {
-  background: #211432;
-  border: 1px solid #59317f;
-  padding: 25px;
-  border-radius: 15px;
-  text-align: center;
-  transition: .3s;
-}
-
-.card:hover {
-  transform: translateY(-5px);
-  border-color: #c084fc;
-}
-
-.card .emoji {
-  font-size: 43px;
-  margin-bottom: 15px;
-}
-
-.card h3 {
-  color: #d8b4fe;
-  margin-bottom: 12px;
-}
-
-.card p {
-  color: #ddd;
-  line-height: 1.6;
-  font-size: 14px;
-  margin-bottom: 15px;
-}
-
-.website-box {
-  background: linear-gradient(135deg,#3b1763,#211432);
-  border-radius: 20px;
-  padding: 40px 20px;
-  text-align: center;
-}
-
-.website-box p {
-  line-height: 1.8;
-  margin: 15px auto;
-  max-width: 650px;
-  color: #eee;
-}
-
-footer {
-  background: #090611;
-  padding: 35px 20px;
-  text-align: center;
-  color: #bbb;
-  line-height: 2;
-}
-
-footer a {
-  color: #c084fc;
-  text-decoration: none;
-}
-
-@media(max-width:600px) {
-  .hero h1 { font-size: 31px; }
-  header { justify-content: center; }
-  nav { text-align: center; }
-  nav a { display: inline-block; }
-}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#f8f7fc;color:#24213a}
+header{background:#5520a8;color:white;padding:20px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
+.logo{font-size:23px;font-weight:bold}
+nav a{color:white;text-decoration:none;margin:8px;font-size:14px}
+.hero{text-align:center;padding:75px 20px;background:linear-gradient(135deg,#5520a8,#9b65e9);color:white}
+.hero h1{font-size:38px;margin-bottom:15px}
+.hero p{font-size:17px;margin-bottom:25px}
+.btn{display:inline-block;background:white;color:#5520a8;padding:13px 23px;border-radius:8px;text-decoration:none;font-weight:bold}
+.search{padding:25px;text-align:center}
+.search input{width:90%;max-width:500px;padding:15px;border:1px solid #ddd;border-radius:8px;font-size:16px}
+section{padding:35px 6%}
+h2{text-align:center;color:#5520a8;margin-bottom:25px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
+.card{background:white;padding:25px;border-radius:12px;text-align:center;box-shadow:0 3px 15px #ddd}
+.card h3{margin:12px 0;color:#5520a8}
+.card p{color:#666;font-size:14px}
+.icon{font-size:38px}
+.seller{background:#eee6fb;text-align:center;padding:45px 20px;border-radius:14px}
+.seller p{margin:15px}
+footer{background:#24133e;color:white;text-align:center;padding:30px 15px;line-height:2}
+footer a{color:white}
 </style>
 </head>
-
 <body>
-
 <header>
-  <div class="logo">MR.FAISAL SELLER</div>
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#websites">Websites</a>
-    <a href="#categories">Categories</a>
-    <a href="#products">Products</a>
-    <a href="#contact">Contact</a>
-  </nav>
+<div class="logo">Mr.Faisal Seller 🌍</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#products">Products</a>
+<a href="#seller">Become a Seller</a>
+<a href="#contact">Contact</a>
+</nav>
 </header>
 
 <div class="hero" id="home">
-  <h1>Welcome to <span>Mr.Faisal Seller</span></h1>
-  <p>
-    Discover amazing products and professional websites.<br>
-    Shop Smart. Discover More. Grow Better.
-  </p>
-  <a href="#products" class="btn">Explore Products</a>
-  <a href="#websites" class="btn">Buy Websites</a>
+<h1>Welcome to Mr.Faisal Seller</h1>
+<p>Your Global Marketplace – India to the World</p>
+<a class="btn" href="#products">Explore Marketplace</a>
 </div>
 
-<section id="websites">
-  <div class="website-box">
-    <h2 class="section-title">Website Selling</h2>
-    <p>
-      Looking for a professional website for your business?
-      Explore our website design and ready-made website services.
-    </p>
-    <a href="#contact" class="btn">Enquire Now</a>
-  </div>
-</section>
-
-<section id="categories">
-  <h2 class="section-title">Shop By Category</h2>
-
-  <div class="categories">
-    <div class="card">
-      <div class="emoji">📱</div>
-      <h3>Electronics</h3>
-      <p>Explore gadgets and electronic accessories.</p>
-      <a href="#products" class="btn">Explore</a>
-    </div>
-
-    <div class="card">
-      <div class="emoji">👕</div>
-      <h3>Fashion</h3>
-      <p>Discover fashion and lifestyle products.</p>
-      <a href="#products" class="btn">Explore</a>
-    </div>
-
-    <div class="card">
-      <div class="emoji">🏠</div>
-      <h3>Home & Kitchen</h3>
-      <p>Useful products for everyday living.</p>
-      <a href="#products" class="btn">Explore</a>
-    </div>
-
-    <div class="card">
-      <div class="emoji">💻</div>
-      <h3>Digital Products</h3>
-      <p>Explore digital designs and resources.</p>
-      <a href="#products" class="btn">Explore</a>
-    </div>
-  </div>
-</section>
+<div class="search">
+<input type="search" placeholder="Search products...">
+</div>
 
 <section id="products">
-  <h2 class="section-title">Featured Products</h2>
-
-  <div class="products">
-    <div class="card">
-      <div class="emoji">🎧</div>
-      <h3>Wireless Earbuds</h3>
-      <p>Discover wireless audio accessories.</p>
-      <a href="#contact" class="btn">Coming Soon</a>
-    </div>
-
-    <div class="card">
-      <div class="emoji">⌚</div>
-      <h3>Smart Watch</h3>
-      <p>Explore smart wearable technology.</p>
-      <a href="#contact" class="btn">Coming Soon</a>
-    </div>
-
-    <div class="card">
-      <div class="emoji">🎒</div>
-      <h3>Fashion Accessories</h3>
-      <p>Discover everyday fashion essentials.</p>
-      <a href="#contact" class="btn">Coming Soon</a>
-    </div>
-  </div>
+<h2>Explore Categories</h2>
+<div class="cards">
+<div class="card"><div class="icon">👕</div><h3>Fashion</h3><p>Discover fashion products.</p></div>
+<div class="card"><div class="icon">📱</div><h3>Electronics</h3><p>Explore modern technology.</p></div>
+<div class="card"><div class="icon">🏠</div><h3>Home & Living</h3><p>Products for your home.</p></div>
+<div class="card"><div class="icon">🎁</div><h3>Accessories</h3><p>Discover more products.</p></div>
+</div>
 </section>
 
-<section id="about">
-  <h2 class="section-title">About Us</h2>
-  <div class="card">
-    <h3>About Mr.Faisal Seller</h3>
-    <p>
-      Mr.Faisal Seller is an online platform for discovering
-      useful products, digital resources and website services.
-      Our goal is to make online shopping discovery simple.
-    </p>
-  </div>
+<section id="seller">
+<div class="seller">
+<h2>Become a Seller</h2>
+<p>Grow your business and reach customers around the world.</p>
+<a class="btn" href="mailto:contact@mrfaixuseller.com?subject=Seller%20Registration">Contact to Join</a>
+</div>
 </section>
 
 <section id="contact">
-  <h2 class="section-title">Contact Us</h2>
-  <div class="card">
-    <h3>Have a Question?</h3>
-    <p>For website services and business enquiries, contact us.</p>
-    <a href="mailto:YOUR_EMAIL_HERE" class="btn">Email Us</a>
-  </div>
+<h2>Contact Us</h2>
+<div class="card">
+<p>Have questions about our marketplace?</p>
+<p>Email: Contact us to learn more.</p>
+</div>
 </section>
 
 <footer>
-  <p>© 2026 Mr.Faisal Seller. All Rights Reserved.</p>
-  <p>
-    <a href="#about">About Us</a> |
-    <a href="#contact">Contact</a>
-  </p>
-  <p>
-    Affiliate Disclosure: Some links on this website may be
-    affiliate links. We may earn a commission from qualifying
-    purchases at no additional cost to customers.
-  </p>
+<strong>Mr.Faisal Seller</strong>
+<p>Building a Global Marketplace 🌍</p>
+<p>© 2026 Mr.Faisal Seller. All rights reserved.</p>
 </footer>
-
 </body>
 </html>
