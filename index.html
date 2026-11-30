@@ -1,84 +1,301 @@
+
 <!DOCTYPE html>
-<html lang="hi">
+<html lang="en">
 <head>
- <meta name="google-site-verification" content="7OTShCq3ubUiL0dwp2zUIiK6XTQPH6z4Bek5GYfPRUo" />
-<title>mr.faisal_ seller | Website Marketplace</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Mr.Faisal Seller - Discover websites, electronics, fashion and useful products.">
+<title>Mr.Faisal Seller | Online Store</title>
+
 <style>
-:root{--bg:#0b1020;--panel:#121a30;--panel2:#17223d;--text:#f4f7ff;--muted:#aab6d1;--accent:#78e0c2;--accent2:#8ca8ff;--line:#263452}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0%,#1c3151 0,transparent 32%),var(--bg);color:var(--text);font-family:Inter,system-ui,Arial,sans-serif;line-height:1.55}
-a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
-header{position:sticky;top:0;z-index:5;background:#0b1020eF;border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}
-.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-weight:850;font-size:20px;letter-spacing:-.5px}.brand span{color:var(--accent)}
-nav{display:flex;gap:22px;color:var(--muted);font-size:14px}nav a:hover{color:var(--accent)}
-.btn{border:0;border-radius:12px;padding:12px 17px;font-weight:750;cursor:pointer;background:var(--accent);color:#092019;display:inline-block}.btn.secondary{background:#263654;color:var(--text);border:1px solid #3a4d72}.btn:hover{filter:brightness(1.08)}
-.hero{padding:76px 0 55px;display:grid;grid-template-columns:1.2fr .8fr;gap:35px;align-items:center}.eyebrow{color:var(--accent);font-weight:800;font-size:12px;letter-spacing:2px;text-transform:uppercase}
-h1{font-size:clamp(38px,6vw,65px);line-height:1.04;letter-spacing:-2px;margin:14px 0 18px}.hero p{color:var(--muted);font-size:17px;max-width:590px}
-.hero-card{background:linear-gradient(145deg,#1d3152,#111a2e);border:1px solid #33466b;border-radius:24px;padding:28px;box-shadow:0 24px 70px #0005}.hero-card .big{font-size:48px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:25px}.stat{background:#ffffff0b;padding:14px;border-radius:13px}.stat b{display:block;font-size:21px}.stat small{color:var(--muted)}
-.section{padding:36px 0 65px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:22px}h2{font-size:29px;margin:0 0 5px}.sub{color:var(--muted);margin:0}
-.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px}.field,select,textarea{background:#111a2e;border:1px solid var(--line);border-radius:11px;color:var(--text);padding:12px 13px;font:inherit;min-width:0}.field{flex:1;min-width:190px}select{min-width:145px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.listing{background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:.2s}.listing:hover{transform:translateY(-4px);border-color:#54718f}.thumb{height:135px;background:linear-gradient(135deg,#294b65,#18233e);display:grid;place-items:center;font-size:48px}.listing-body{padding:18px}.tag{display:inline-block;background:#203a40;color:var(--accent);padding:4px 9px;border-radius:30px;font-size:11px;font-weight:800}.listing h3{margin:10px 0 5px}.listing p{color:var(--muted);font-size:13px;min-height:40px}.price-row{display:flex;justify-content:space-between;align-items:center;margin-top:15px}.price{font-size:20px;font-weight:850}.empty{grid-column:1/-1;text-align:center;padding:40px;color:var(--muted);border:1px dashed var(--line);border-radius:16px}
-.panel{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:24px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.form-grid label{display:grid;gap:6px;color:var(--muted);font-size:13px}.form-grid .full{grid-column:1/-1}textarea{resize:vertical;min-height:90px}.note{font-size:12px;color:var(--muted);margin-top:12px}
-footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:13px}.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-@media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:48px}.grid{grid-template-columns:repeat(2,1fr)}nav{gap:12px}}
-@media(max-width:560px){nav{display:none}.grid{grid-template-columns:1fr}.form-grid{grid-template-columns:1fr}.form-grid .full{grid-column:auto}.section-head{align-items:start;flex-direction:column}.stats{grid-template-columns:1fr 1fr 1fr}.hero-card{padding:20px}}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #100b1d;
+  color: white;
+}
+
+header {
+  background: #1b1030;
+  padding: 20px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  border-bottom: 1px solid #6332a5;
+}
+
+.logo {
+  color: #c084fc;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 8px;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #c084fc;
+}
+
+.hero {
+  text-align: center;
+  padding: 90px 20px;
+  background: linear-gradient(135deg,#35105f,#160c29,#090611);
+}
+
+.hero h1 {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+.hero h1 span {
+  color: #c084fc;
+}
+
+.hero p {
+  color: #ddd;
+  margin-bottom: 28px;
+  line-height: 1.7;
+}
+
+.btn {
+  display: inline-block;
+  background: #9333ea;
+  color: white;
+  padding: 13px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  margin: 5px;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background: #a855f7;
+}
+
+section {
+  padding: 55px 7%;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 30px;
+  color: #c084fc;
+  margin-bottom: 30px;
+}
+
+.categories, .products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(210px,1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #211432;
+  border: 1px solid #59317f;
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: #c084fc;
+}
+
+.card .emoji {
+  font-size: 43px;
+  margin-bottom: 15px;
+}
+
+.card h3 {
+  color: #d8b4fe;
+  margin-bottom: 12px;
+}
+
+.card p {
+  color: #ddd;
+  line-height: 1.6;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.website-box {
+  background: linear-gradient(135deg,#3b1763,#211432);
+  border-radius: 20px;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.website-box p {
+  line-height: 1.8;
+  margin: 15px auto;
+  max-width: 650px;
+  color: #eee;
+}
+
+footer {
+  background: #090611;
+  padding: 35px 20px;
+  text-align: center;
+  color: #bbb;
+  line-height: 2;
+}
+
+footer a {
+  color: #c084fc;
+  text-decoration: none;
+}
+
+@media(max-width:600px) {
+  .hero h1 { font-size: 31px; }
+  header { justify-content: center; }
+  nav { text-align: center; }
+  nav a { display: inline-block; }
+}
 </style>
 </head>
+
 <body>
-<header><div class="wrap nav"><a class="brand" href="#">mr.faisal_<span>seller</span></a><nav><a href="#listings">Websites</a><a href="#sell">List your website</a><a href="#about">About</a></nav><a class="btn" href="#sell">Sell a website</a></div></header>
-<main>
-<section class="wrap hero">
- <div><div class="eyebrow">Simple website marketplace</div><h1>Find a website.<br><span style="color:var(--accent)">Make it yours.</span></h1><p>Websites explore karein ya apni website ki listing banayein. Saaf, simple aur beginner-friendly marketplace demo.</p><div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:24px"><a class="btn" href="#listings">Explore websites</a><a class="btn secondary" href="#sell">Create listing</a></div></div>
- <div class="hero-card"><div class="big">🌐</div><h2>Sell & discover</h2><p>Apni website ki details aur asking price share karein. Interested buyers listing par diye gaye contact option se aapse baat kar sakte hain.</p><div class="stats"><div class="stat"><b id="count">3</b><small>Listings</small></div><div class="stat"><b>24/7</b><small>Browse</small></div><div class="stat"><b>₹</b><small>INR prices</small></div></div></div>
+
+<header>
+  <div class="logo">MR.FAISAL SELLER</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#websites">Websites</a>
+    <a href="#categories">Categories</a>
+    <a href="#products">Products</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <h1>Welcome to <span>Mr.Faisal Seller</span></h1>
+  <p>
+    Discover amazing products and professional websites.<br>
+    Shop Smart. Discover More. Grow Better.
+  </p>
+  <a href="#products" class="btn">Explore Products</a>
+  <a href="#websites" class="btn">Buy Websites</a>
+</div>
+
+<section id="websites">
+  <div class="website-box">
+    <h2 class="section-title">Website Selling</h2>
+    <p>
+      Looking for a professional website for your business?
+      Explore our website design and ready-made website services.
+    </p>
+    <a href="#contact" class="btn">Enquire Now</a>
+  </div>
 </section>
-<section class="section" id="listings"><div class="wrap">
- <div class="section-head"><div><div class="eyebrow">Marketplace</div><h2>Featured websites</h2><p class="sub">Search karein aur category ke hisaab se filter karein.</p></div></div>
- <div class="toolbar"><input class="field" id="search" placeholder="Search website name or details..."><select id="category"><option value="">All categories</option><option>Blog</option><option>Business</option><option>Portfolio</option><option>E-commerce</option><option>Other</option></select></div>
- <div class="grid" id="cards"></div>
-</div></section>
-<section class="section" id="sell"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Start here</div><h2>List your website</h2><p class="sub">Form bharein; listing isi browser mein save hogi.</p></div></div>
- <div class="panel"><form id="listingForm" class="form-grid">
- <label>Website name<input class="field" name="name" required maxlength="55" placeholder="Example: My Travel Blog"></label>
- <label>Category<select name="category" required><option value="">Choose category</option><option>Blog</option><option>Business</option><option>Portfolio</option><option>E-commerce</option><option>Other</option></select></label>
- <label>Asking price (INR)<input class="field" name="price" type="number" min="0" required placeholder="5000"></label>
- <label>Website URL<input class="field" name="url" type="url" placeholder="https://example.com"></label>
- <label class="full">Short description<textarea name="description" required maxlength="240" placeholder="Website ke baare mein 1-2 lines likhein..."></textarea></label>
- <label class="full">Contact email or phone<input class="field" name="contact" required maxlength="80" placeholder="Your contact detail"></label>
- <div class="full"><button class="btn" type="submit">Publish listing</button><p class="note">Demo note: listings sirf aapke isi browser/device mein save hoti hain. Public website par sabko dikhane ke liye hosting aur database/backend ki zaroorat hogi. Payment is site par collect nahi hoti.</p></div>
- </form></div>
-</div></section>
-<section class="section" id="about"><div class="wrap panel"><div class="eyebrow">About</div><h2>mr.faisal_ seller</h2><p class="sub">A simple place to showcase website listings. Buyer aur seller ko deal, ownership, traffic aur payment details independently verify karni chahiye. Is demo mein AI ka use nahi hai.</p></div></section>
-</main>
-<footer><div class="wrap foot"><span>© <span id="year"></span> mr.faisal_ seller</span><span>Built with HTML · CSS · JavaScript</span></div></footer>
-<script>
-const starter=[
-{name:"Creative Portfolio",category:"Portfolio",price:2500,url:"",description:"A clean portfolio concept for showcasing creative work.",contact:"demo@example.com",emoji:"🎨"},
-{name:"Daily Tech Blog",category:"Blog",price:4500,url:"",description:"A sample blog listing for technology articles and updates.",contact:"demo@example.com",emoji:"📰"},
-{name:"Local Business Site",category:"Business",price:6000,url:"",description:"A sample business website listing with service information.",contact:"demo@example.com",emoji:"🏢"}
-];
-const KEY="mrFaisalSellerListings";
-let listings;try{listings=JSON.parse(localStorage.getItem(KEY))||starter}catch(e){listings=starter}
-const cards=document.getElementById("cards");
-function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
-function render(){
- const q=document.getElementById("search").value.toLowerCase(),cat=document.getElementById("category").value;
- const found=listings.filter(x=>(!cat||x.category===cat)&&(`${x.name} ${x.description} ${x.category}`).toLowerCase().includes(q));
- document.getElementById("count").textContent=listings.length;
- cards.innerHTML=found.length?found.map(x=>`<article class="listing"><div class="thumb">${esc(x.emoji||"🌐")}</div><div class="listing-body"><span class="tag">${esc(x.category)}</span><h3>${esc(x.name)}</h3><p>${esc(x.description)}</p><div class="price-row"><span class="price">₹${Number(x.price).toLocaleString("en-IN")}</span><button class="btn secondary" onclick="contactSeller('${encodeURIComponent(x.contact)}','${encodeURIComponent(x.name)}','${encodeURIComponent(x.url||"")}')">Contact</button></div></div></article>`).join(""):'<div class="empty">No listings found. Search change karein ya nayi listing add karein.</div>';
-}
-function contactSeller(contact,name,url){
- const c=decodeURIComponent(contact),n=decodeURIComponent(name),u=decodeURIComponent(url);
- const msg=`Hello, I am interested in your website listing: ${n}. ${u}`;
- if(c.includes("@")) location.href=`mailto:${encodeURIComponent(c)}?subject=${encodeURIComponent("Website enquiry: "+n)}&body=${encodeURIComponent(msg)}`;
- else if(/^[+0-9 ()-]{7,}$/.test(c)) window.open(`https://wa.me/${c.replace(/\D/g,"")}?text=${encodeURIComponent(msg)}`,"_blank");
- else alert("Seller contact: "+c+"\\nPlease contact the seller directly.");
-}
-document.getElementById("listingForm").addEventListener("submit",e=>{
- e.preventDefault();const f=new FormData(e.target);
- const item={name:f.get("name").trim(),category:f.get("category"),price:Number(f.get("price")),url:f.get("url").trim(),description:f.get("description").trim(),contact:f.get("contact").trim(),emoji:"🌐"};
- listings.unshift(item);localStorage.setItem(KEY,JSON.stringify(listings));e.target.reset();render();document.getElementById("listings").scrollIntoView({behavior:"smooth"});alert("Listing saved in this browser!");
-});
-document.getElementById("search").addEventListener("input",render);
-document.getElementById("category").addEventListener("change",render);
-document.getElementById("year").textContent=new Date().getFullYear();render();
-</script>
-</body></html>
+
+<section id="categories">
+  <h2 class="section-title">Shop By Category</h2>
+
+  <div class="categories">
+    <div class="card">
+      <div class="emoji">📱</div>
+      <h3>Electronics</h3>
+      <p>Explore gadgets and electronic accessories.</p>
+      <a href="#products" class="btn">Explore</a>
+    </div>
+
+    <div class="card">
+      <div class="emoji">👕</div>
+      <h3>Fashion</h3>
+      <p>Discover fashion and lifestyle products.</p>
+      <a href="#products" class="btn">Explore</a>
+    </div>
+
+    <div class="card">
+      <div class="emoji">🏠</div>
+      <h3>Home & Kitchen</h3>
+      <p>Useful products for everyday living.</p>
+      <a href="#products" class="btn">Explore</a>
+    </div>
+
+    <div class="card">
+      <div class="emoji">💻</div>
+      <h3>Digital Products</h3>
+      <p>Explore digital designs and resources.</p>
+      <a href="#products" class="btn">Explore</a>
+    </div>
+  </div>
+</section>
+
+<section id="products">
+  <h2 class="section-title">Featured Products</h2>
+
+  <div class="products">
+    <div class="card">
+      <div class="emoji">🎧</div>
+      <h3>Wireless Earbuds</h3>
+      <p>Discover wireless audio accessories.</p>
+      <a href="#contact" class="btn">Coming Soon</a>
+    </div>
+
+    <div class="card">
+      <div class="emoji">⌚</div>
+      <h3>Smart Watch</h3>
+      <p>Explore smart wearable technology.</p>
+      <a href="#contact" class="btn">Coming Soon</a>
+    </div>
+
+    <div class="card">
+      <div class="emoji">🎒</div>
+      <h3>Fashion Accessories</h3>
+      <p>Discover everyday fashion essentials.</p>
+      <a href="#contact" class="btn">Coming Soon</a>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <h2 class="section-title">About Us</h2>
+  <div class="card">
+    <h3>About Mr.Faisal Seller</h3>
+    <p>
+      Mr.Faisal Seller is an online platform for discovering
+      useful products, digital resources and website services.
+      Our goal is to make online shopping discovery simple.
+    </p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2 class="section-title">Contact Us</h2>
+  <div class="card">
+    <h3>Have a Question?</h3>
+    <p>For website services and business enquiries, contact us.</p>
+    <a href="mailto:YOUR_EMAIL_HERE" class="btn">Email Us</a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Mr.Faisal Seller. All Rights Reserved.</p>
+  <p>
+    <a href="#about">About Us</a> |
+    <a href="#contact">Contact</a>
+  </p>
+  <p>
+    Affiliate Disclosure: Some links on this website may be
+    affiliate links. We may earn a commission from qualifying
+    purchases at no additional cost to customers.
+  </p>
+</footer>
+
+</body>
+</html>
