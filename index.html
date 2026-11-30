@@ -132,5 +132,18 @@ document.getElementById('formMessage').innerText='Your email app will open to se
 window.location.href='mailto:?subject='+subject+'&body='+body;
 }
 </script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script>
+const SUPABASE_URL = "https://zteqxzmmluimmmdoezha.supabase.co";
+const SUPABASE_KEY = "sb_publishable_dB570cC4pZAIwBCibJiWww_aO4Y4N4Q";
+
+const supabaseClient = supabase.createClient(
+  SUPABASE_URL,
+  SUPABASE_KEY
+);
+
+console.log("Mr.Faisal Seller Connected!");
+</script>
 </body>
 </html>
