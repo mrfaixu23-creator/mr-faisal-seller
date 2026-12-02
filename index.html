@@ -64,18 +64,11 @@ h2{color:#c9a5ff}
 <button onclick="logout()">Logout</button>
 </section>
 </main>
-
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
-const SUPABASE_URL = "YAHAN_PROJECT_URL";
-const SUPABASE_KEY = "YAHAN_ANON_KEY";
-  const { data: { user } } = await supabaseClient.auth.getUser();
-
-if (user) {
-  console.log("User logged in:", user.id);
-} else {
-  console.log("User not logged in");
-}
-
+const SUPABASE_URL = "https://ddackqffpyysvathtsuz.supabase.co";
+const SUPABASE_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImRkYWNrcWZmcHl5c3ZhdGh0c3V6Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU5OTUzMzEsImV4cCI6MjExMTU3MTMzMX0.pJ74q7lDIO4DxiQ39jeE2d5_kmzNKD7OnLDS6rb8zSs";
+  
 const client = supabase.createClient(SUPABASE_URL,SUPABASE_KEY);
 
 function show(id){
@@ -125,25 +118,19 @@ show("dashboard");
 }
 }
 checkSession();
-</script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</script>
+  
 
 <script>
-const SUPABASE_URL = "https://zteqxzmmluimmmdoezha.supabase.co";
-const SUPABASE_KEY = "sb_publishable_dB570cC4pZAIwBCibJiWww_aO4Y4N4Q";
-
-const supabaseClient = supabase.createClient(
-  SUPABASE_URL,
-  SUPABASE_KEY
-);
 
 console.log("Mr.Faisal Seller Connected!");
   async function checkOwner() {
-  const { data: { user } } = await supabaseClient.auth.getUser();
+  const { data: { user } } = await client.auth.getUser()
 
   if (!user) return;
 
-  const { data } = await supabaseClient
+  const { data } = await client
     .from("profiles")
     .select("role")
     .eq("id", user.id)
@@ -159,7 +146,7 @@ checkOwner();
   <div id="ownerPanel" style="display:none; padding:20px;">
   <h2>Mr.Faisal Seller - Owner Panel</h2>
   <p>Welcome, Owner!</p>
-  <button onclick="supabaseClient.auth.signOut().then(()=>location.reload())">
+  <button onclick="client.auth.signOut().then(()=>location.reload())">
     Logout
   </button>
   </div>
