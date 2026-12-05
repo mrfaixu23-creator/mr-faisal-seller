@@ -110,7 +110,7 @@ function isAdmin(){ return profile?.role === "admin"; }
 
 function renderNav(){
   let h = `<button class="btn ghost" onclick="go('home')">Home</button>`;
-  if(!user) h += `<button class="btn ghost" onclick="go('login')">Login / Signup</button><button class="btn ghost" onclick="go('admin-login')">Owner Login</button>`;
+  if(!user) h += `<button class="btn ghost" onclick="go('login')">Login / Signup</button>`;
   else {
     h += `<button class="btn ghost" onclick="go('dashboard')">Dashboard</button>`;
     if(isAdmin()) h += `<button class="btn ghost" onclick="go('owner')">Owner Panel</button>`;
