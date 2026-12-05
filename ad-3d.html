@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mr. Faisal Seller - 3D Ad</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{background:#0b1226;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;display:flex;align-items:center;justify-content:center;padding:12px}
+.ad{position:relative;width:100%;max-width:900px;min-height:340px;border-radius:22px;overflow:hidden;color:#fff;
+  background:radial-gradient(circle at 78% 30%,#2563eb 0%,#1e3a8a 38%,#0b1226 78%);
+  display:flex;align-items:center;gap:10px;padding:28px 30px;box-shadow:0 20px 60px rgba(37,99,235,.35)}
+.ad::before{content:"";position:absolute;inset:0;background:
+  linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px) 0 0/38px 38px,
+  linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px) 0 0/38px 38px;
+  -webkit-mask-image:radial-gradient(circle at 75% 50%,#000,transparent 70%);mask-image:radial-gradient(circle at 75% 50%,#000,transparent 70%)}
+.txt{position:relative;z-index:2;flex:1.1;min-width:0}
+.brand{font-weight:800;letter-spacing:.5px;font-size:15px;opacity:.95}.brand b{color:#f59e0b}
+h1{font-size:clamp(26px,5vw,44px);line-height:1.1;margin:10px 0 8px;font-weight:900}
+h1 span{color:#f59e0b}
+p{opacity:.9;font-size:clamp(14px,2.4vw,18px);margin-bottom:18px}
+.cta{display:inline-block;background:#f59e0b;color:#14213d;font-weight:800;text-decoration:none;padding:12px 24px;border-radius:99px;font-size:16px;
+  box-shadow:0 8px 24px rgba(245,158,11,.45);animation:pulse 1.8s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.07)}}
+.stage{position:relative;z-index:2;flex:1;height:290px;display:flex;align-items:center;justify-content:center;perspective:900px}
+.scene{position:relative;width:150px;height:150px;transform-style:preserve-3d;animation:spin 12s linear infinite}
+@keyframes spin{from{transform:rotateX(-18deg) rotateY(0)}to{transform:rotateX(-18deg) rotateY(360deg)}}
+.face{position:absolute;width:150px;height:150px;border-radius:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  font-weight:900;text-align:center;border:2px solid rgba(255,255,255,.35);backdrop-filter:blur(2px)}
+.f1{transform:translateZ(75px);background:linear-gradient(135deg,#1e3a8a,#2563eb)}
+.f2{transform:rotateY(90deg) translateZ(75px);background:linear-gradient(135deg,#f59e0b,#fbbf24);color:#14213d;font-size:34px}
+.f3{transform:rotateY(180deg) translateZ(75px);background:linear-gradient(135deg,#16a34a,#4ade80);color:#fff;font-size:34px}
+.f4{transform:rotateY(-90deg) translateZ(75px);background:linear-gradient(135deg,#7c3aed,#a78bfa);color:#fff;font-size:34px}
+.f5{transform:rotateX(90deg) translateZ(75px);background:#dbeafe}
+.f6{transform:rotateX(-90deg) translateZ(75px);background:#1e293b}
+.face small{font-size:13px;letter-spacing:2px;display:block;margin-top:4px}
+.mini{position:absolute;width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:16px;
+  animation:float 4s ease-in-out infinite;box-shadow:0 8px 20px rgba(0,0,0,.35)}
+.m1{background:#f59e0b;color:#14213d;top:12%;left:6%;animation-delay:0s}
+.m2{background:#22c55e;color:#fff;bottom:10%;left:14%;animation-delay:1.2s}
+.m3{background:#fff;color:#2563eb;top:18%;right:8%;animation-delay:2.2s}
+.m4{background:#a78bfa;color:#fff;bottom:14%;right:12%;animation-delay:.6s}
+@keyframes float{50%{transform:translateY(-16px) rotate(8deg)}}
+.shadow{position:absolute;bottom:14px;width:150px;height:22px;border-radius:50%;background:rgba(0,0,0,.45);filter:blur(10px);animation:sh 12s linear infinite}
+@keyframes sh{50%{transform:scaleX(1.08)}}
+@media(max-width:640px){
+  .ad{flex-direction:column;text-align:center;padding:22px 16px}
+  .stage{height:270px;width:100%}
+  .scene,.face{width:120px;height:120px}
+  .f1{transform:translateZ(60px)}.f2{transform:rotateY(90deg) translateZ(60px);font-size:28px}
+  .f3{transform:rotateY(180deg) translateZ(60px);font-size:28px}.f4{transform:rotateY(-90deg) translateZ(60px);font-size:28px}
+  .f5{transform:rotateX(90deg) translateZ(60px)}.f6{transform:rotateX(-90deg) translateZ(60px)}
+}
+@media(prefers-reduced-motion:reduce){.scene,.mini,.cta,.shadow{animation:none}}
+</style>
+</head>
+<body>
+<a href="https://mrfaixu23-creator.github.io/mr-faisal-seller/" target="_top" style="text-decoration:none;color:inherit;width:100%;max-width:900px">
+<div class="ad">
+  <div class="txt">
+    <div class="brand">Mr. Faisal <b>Seller</b> · WEBSITE MARKETPLACE</div>
+    <h1>Apni Website <span>Becho</span> ya Kharido!</h1>
+    <p>Bid karo aur apni listing ko <b>#1</b> par laao.<br>Zyada bid, sabse upar!</p>
+    <span class="cta">Abhi Join Karo →</span>
+  </div>
+  <div class="stage">
+    <div class="mini m1">$5</div><div class="mini m2">$</div><div class="mini m3">#1</div><div class="mini m4">★</div>
+    <div class="shadow"></div>
+    <div class="scene">
+      <div class="face f1">
+        <svg width="96" height="96" viewBox="0 0 256 256"><rect x="30" y="50" width="196" height="156" rx="22" fill="#fff"/><rect x="30" y="50" width="196" height="40" rx="22" fill="#dbeafe"/><rect x="30" y="68" width="196" height="22" fill="#dbeafe"/><circle cx="62" cy="70" r="8" fill="#f59e0b"/><circle cx="88" cy="70" r="8" fill="#60a5fa"/><circle cx="114" cy="70" r="8" fill="#93c5fd"/><rect x="62" y="150" width="30" height="36" rx="6" fill="#93c5fd"/><rect x="113" y="124" width="30" height="62" rx="6" fill="#2563eb"/><rect x="164" y="98" width="30" height="88" rx="6" fill="#f59e0b"/></svg>
+      </div>
+      <div class="face f2">#1<small>RANK</small></div>
+      <div class="face f3">SELL<small>WEBSITE</small></div>
+      <div class="face f4">BUY<small>WEBSITE</small></div>
+      <div class="face f5"></div>
+      <div class="face f6"></div>
+    </div>
+  </div>
+</div>
+</a>
+</body>
+</html>
